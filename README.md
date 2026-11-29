@@ -32,11 +32,9 @@ Each one starts with a brief from a (made-up) team that needs something built, a
 
 ## My mini-projects
 
-<!-- Fill this in as you go. Recruiters who open your fork read this first. For example:
-- **Day 9 · Jobs API for a hiring board**: FastAPI service with validation and proper status codes. [code](quests/day09)
--->
 
-_Nothing here yet. Your first one is on day 2._
+Day 2 · Validator for scraped job postings: Built a Pydantic-based validation system with field validators, model validators, title cleaning, salary and URL validation, and structured error handling. [Code](quests/day02)
+
 
 ## All 45, by stage
 
